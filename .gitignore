@@ -1,0 +1,12 @@
+/Lebenslauf/*
+/Arbeitszeugnisse/*
+/Zertifikate/*
+/Stellenausschreibungen/*
+/Anschreiben/*
+/Antwortentwuerfe/*
+/Interviewbriefings/*
+!/.gitignore
+!**/.gitkeep
+/Bewerbungsuebersicht.xlsx
+~$*
+.env*
