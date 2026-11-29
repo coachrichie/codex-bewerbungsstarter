@@ -2,6 +2,8 @@
 
 Eine deutschsprachige Vorlage für den gesamten Bewerbungsablauf, vom belegbaren Lebenslauf bis zum Gesprächsbriefing.
 
+Das [ausführliche Handbuch](HANDBUCH.md) erklärt die Einrichtung, führt eine fiktive Bewerbung durch den gesamten Ablauf und hilft bei typischen Problemen mit Excel, E-Mail und Dateizugriff.
+
 ## In fünf Minuten starten
 
 1. ZIP entpacken oder das GitHub-Repository herunterladen. Den entpackten Ordner als lokales Projekt in Codex öffnen.
